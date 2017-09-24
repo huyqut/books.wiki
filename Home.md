@@ -1,1 +1,1 @@
-Welcome to the books wiki!
+This wiki repository contains notes on books I've read.
