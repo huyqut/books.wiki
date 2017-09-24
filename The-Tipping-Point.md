@@ -12,7 +12,7 @@ Some other key points introduced:
 - Changes during a trend is exponential.
 
 ## Law of Few
-- `Paul Revere`: a paradigm of mouth epidemic who spreads the word of British invasion and plays the key role in the America revoluion.
+- `Paul Revere`: a paradigm of mouth epidemic who spreads the word of British invasion and plays the key role in the America revolution.
 - Experiement: `Small-world`
     - Author: Milgram
     - Goal: Send a snail mail from Omaha to Massachuset.
