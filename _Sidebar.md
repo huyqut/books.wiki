@@ -1,7 +1,7 @@
 Classifications of Books
 
 <details>
-    <summary><b>Psychology and Social Interactions</b></summary>
+    <summary><b>Psychology & Social Interactions</b></summary>
     <p>
 
 1. The Tipping Point
@@ -10,6 +10,11 @@ Classifications of Books
     </p>
 </details>
 
-## Entrepreneurship and Startup
+<details>
+    <summary><b>Entrepreneurship & Startup</b></summary>
+    <p>
 
 1. Zero to One
+
+    </p>
+</details>
