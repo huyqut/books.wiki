@@ -1,10 +1,13 @@
 Classifications of Books
 
-# Psychology and Social Interactions
+<details>
+    <summary><b>Psychology and Social Interactions</b></summary>
+    <p>
+        1. The Tipping Point
+        2. The Willpower Instinct
+    </p>
+</details>
 
-1. The Tipping Point
-2. The Willpower Instinct
-
-# Entrepreneurship and Startup
+## Entrepreneurship and Startup
 
 1. Zero to One
