@@ -86,3 +86,64 @@ There are 2 forms of progresses:
 
 ## All Happy Companies are Different
 
+:question: The business version of the initial question:
+> What valuable company is nobody building?
+
+:exclamation: A company can create a lot of values without being valuable itself. To be valuable, a company must also capture the value it is creating.
+
+- `Perfect Competition`: Each company entering the market will take its own piece of cake. If the cake grows larger by time, it's ok but still attracting more companies to join. Up until the point where the cake cannot grow larger and more companies still come, everyone loses some of their cakes. Some will fail. In the long run, no company makes an economic profit in a competition.
+- `Monopoly`: A monopoly does not need to compete with others. It **owns** the market, it sets the market's price. It can maximize its profit at its own will.
+
+:bookmark: If you want to create and capture lasting value, don't build an undifferentiated commodity business.
+
+### Lies People Tell
+
+:skull: Lies: There are not many differences between competitive companies and monopolies.
+
+:100: Contrarian truth: Difference between perfect competition and monopoly are large like zeros and ones.
+
+#### Monopoly Lies
+
+:bookmark: Monopolies have to like to protect themselves from being molestered and attacked on their business (politically and lawfully).
+
+:clapper: Google: It doesn't claim its monopoly. It shows people how wide its business is, which ranges from search engine to mobile platform. However, its profits largely gained from the advertisements on all these platforms and search engines.
+
+:exclamation: Monopolies focus on the `union` of multiple industries to hide truths of their businesses.
+
+#### Competitor Lies
+
+:skull: The biggest lie is to describe your market extremely narrowly so that you dominate it by definition.
+
+- Don't serve customers that do NOT even exist.
+
+:exclamation: Competitors focus on the `intersection` of multiple customer segments to delude themselves that they can dominate a piece of cake of the market. (which might not be a real piece of cake).
+
+### Ruthless People
+
+> Money is either an important thing or it is everything.
+
+- Competitors belong to the part of everything. They have to fight each other for their own profits and market share. However, the market is so diverse and too many people wanted their own cakes so everyone became ruthless.
+
+- Monopolies belong to the part of the importance. They surpassed every single competitor in the market in such a way that they dominate all the profit. They have time and resources to think of other benefits for their employees and customers.
+
+### Monopoly Capitalism
+
+:question: As described above, a monopoly profits inside people. The next question is: Do they have the same effect on the outsite population?
+:bookmark: A monopoly only goes bad in a static world.
+
+- `Static world`: A static world does not change. A monopoly is a rent collector. They dominate the market and define theirs product's values. Everyone's money goes out of their wallet for no improvement of the world.
+- `Dynamic world`: A dynamic world changes. This is where we live. A monopoly rises above with their innovations and technologies to dominate the market. However, they will soon find themselves being replaced by other markets. AT&T was a monopoly on telephone line before the 60s. They were soon replaced by IBM and other computer manufacturers with the rise of personal computers. Then, IBM was 'couped' by Microsoft for the blooming of software and the maturity of hardware. Later on, Apple took the throne with their re-invented mobile phones and thrive to be the most common platforms that ever spread out.
+> Monopolies replace monoplies.
+
+- Monopoly is the condition of the success of a business. All happy companies are different in their own ways with their own methods and markets. All failed companies shared the same problem: They failed to exit the competition.
+
+## Ideology of Competition
+
+### War and Peace
+
+- Enemies wage war on each other because they share some common thing and both of them want that thing really bad.
+- Either don't throw away punch or throw it hard enough and knock it out the enemy.
+
+## Last Mover Advantage
+
+

@@ -20,3 +20,15 @@ Classifications of Books
 
     </p>
 </details>
+
+---
+
+<details>
+    <summary><b>Habits & Personal Training/b></summary>
+</details>
+
+---
+
+<details>
+    <summary><b>Marketing & Salesmanship</b></summary>
+</details>
